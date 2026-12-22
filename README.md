@@ -17,7 +17,7 @@
             src="https://custom-icon-badges.demolab.com/github/followers/ketlenandrade?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
         />
     </a>
-  <a href="https://www.linkedin.com/in/ketlen-alves-andrade" target="_blank">
+    <a href="https://www.linkedin.com/in/ketlen-alves-andrade" target="_blank">
         <img 
             alt="LinkedIn" 
             title="Conecte-se comigo no LinkedIn" 
@@ -32,24 +32,26 @@
 
 Sou Desenvolvedora FullStack e apaixonada por transformar ideias em código. Atualmente, tenho 22 anos e estou cursando **Sistemas de Informação na Universidade Estadual de Montes Claros (Unimontes)**. Minha trajetória é guiada pela curiosidade e pela vontade de construir soluções que impactam.
 
-Meu foco é o desenvolvimento de aplicações web completas, unindo interfaces modernas com back-ends robustos.
+Meu foco é o desenvolvimento de aplicações web completas, unindo interfaces modernas com back-ends robustos. Também tenho interesse em análise de dados.
 
 ---
 
 ### 🤖 Linguagens e Tecnologias
 
 <div style="display: inline_block">
+  <img align="center" alt="PHP" title="PHP" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" />
+  <img align="center" alt="JavaScript" title="JavaScript" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+  <img align="center" alt="Python" title="Python" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
+  <img align="center" alt="Java" title="Java" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
+  <img align="center" alt="C" title="C" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" />
   <img align="center" alt="HTML" title="HTML" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
   <img align="center" alt="CSS" title="CSS" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
-  <img align="center" alt="JavaScript" title="JavaScript" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-  <img align="center" alt="TypeScript" title="TypeScript" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
   <img align="center" alt="React" title="React" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
-  <img align="center" alt="Next.js" title="Next.js" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" />
+  <img align="center" alt="Vue.js" title="Vue.js" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" />
   <img align="center" alt="Bootstrap" title="Bootstrap" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" />
-  <img align="center" alt="Tailwind" title="Tailwind" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" />
-  <img align="center" alt="PHP" title="PHP" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" />
-  <img align="center" alt="Git" title="Git" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
-  <img align="center" alt="Python" title="Python" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
+  <img align="center" alt="Docker" title="Docker" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" />
+  <img align="center" alt="PySpark" title="PySpark" src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" />
+  <img align="center" alt="Spark SQL" title="Spark SQL" src="https://img.shields.io/badge/Spark%20SQL-E25A1C?style=flat-square&logo=apachespark&logoColor=white" />
 </div>
 
 <br/>
@@ -66,13 +68,11 @@ Meu foco é o desenvolvimento de aplicações web completas, unindo interfaces m
     style="padding-right: 10px;" 
     src="https://github-readme-stats.vercel.app/api?username=ketlenandrade&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
   />
-
   <img 
-      align="left" 
-      alt="Top Langs" 
-      height="180" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=ketlenandrade&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8" 
+    align="left" 
+    alt="Linguagens mais usadas" 
+    height="180" 
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ketlenandrade&theme=tokyonight&layout=compact&locale=pt-br&custom_title=Tecnologias&langs_count=8&size_weight=0.5&count_weight=0.5&hide=typescript" 
   />
 </div>
 <br clear="all">
-<br>
