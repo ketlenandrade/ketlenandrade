@@ -66,13 +66,13 @@ Meu foco é o desenvolvimento de aplicações web completas, unindo interfaces m
     alt="GitHub Stats" 
     height="180" 
     style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=ketlenandrade&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
+    src="https://github-readme-stats.vercel.app/api?username=ketlenandrade&show_icons=true&theme=tokyonight&locale=pt-br" 
   />
   <img 
     align="left" 
     alt="Linguagens mais usadas" 
     height="180" 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ketlenandrade&theme=tokyonight&layout=compact&locale=pt-br&custom_title=Tecnologias&langs_count=8&size_weight=0.5&count_weight=0.5&hide=typescript" 
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ketlenandrade&theme=tokyonight&layout=compact&locale=pt-br&custom_title=Tecnologias&langs_count=8&size_weight=0.5&count_weight=0.5&hide=typescript,hcl,shell,dockerfile" 
   />
 </div>
 <br clear="all">
