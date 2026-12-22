@@ -30,8 +30,6 @@
 
 ### Sobre Mim
 
-### Sobre Mim
-
 Sou Desenvolvedora FullStack e trabalho com análise de dados. Tenho 23 anos e estou cursando **Sistemas de Informação na Universidade Estadual de Montes Claros (Unimontes)**. Minha trajetória é guiada pela curiosidade e pela vontade de construir soluções que impactam.
 
 Desenvolvo aplicações web, unindo interfaces modernas a back-ends robustos, e trabalho com dados usando Python, PySpark e Spark SQL, para transformar informações em apoio à tomada de decisão.
